@@ -20,3 +20,4 @@
 [Kaggler がよく使う「LightGBM」とは？【機械学習】](https://rightcode.co.jp/blog/information-technology/lightgbm-useful-for-kaggler)<br>
 [agusblog](https://agusblog.net/ai-keiba-predict/)<br>
 [AISS BLOG](https://aissblog.com/about_development_keiba_ai_1)<br>
+[競馬AI開発に役立つおすすめ書籍](https://aissblog.com/recommend_books)<br>
