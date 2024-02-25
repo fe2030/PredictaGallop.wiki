@@ -15,7 +15,8 @@
 [競馬用語辞典](https://www.jra.go.jp/kouza/yougo/index.html)
 
 ## 参考サイト
-[「機械学習で競馬予想」をガチで作る〜「予測してみた」で終わらせないAI開発〜](https://qiita.com/dijzpeb/items/db74aa9726aaf55201eb)
-[プログラミング初心者がChat gptを使って競馬AIを作った話](https://note.com/ladfk78952/n/n815386dd07f2)
-[Kaggler がよく使う「LightGBM」とは？【機械学習】](https://rightcode.co.jp/blog/information-technology/lightgbm-useful-for-kaggler)
-[agusblog](https://agusblog.net/ai-keiba-predict/)
+[「機械学習で競馬予想」をガチで作る〜「予測してみた」で終わらせないAI開発〜](https://qiita.com/dijzpeb/items/db74aa9726aaf55201eb)<br>
+[プログラミング初心者がChat gptを使って競馬AIを作った話](https://note.com/ladfk78952/n/n815386dd07f2)<br>
+[Kaggler がよく使う「LightGBM」とは？【機械学習】](https://rightcode.co.jp/blog/information-technology/lightgbm-useful-for-kaggler)<br>
+[agusblog](https://agusblog.net/ai-keiba-predict/)<br>
+[AISS BLOG](https://aissblog.com/about_development_keiba_ai_1)<br>
