@@ -29,3 +29,4 @@
 [AISS BLOG](https://aissblog.com/about_development_keiba_ai_1)<br>
 [競馬AI開発に役立つおすすめ書籍](https://aissblog.com/recommend_books)<br>
 [stockedge.jpの技術メモ](https://stockedge.hatenablog.com/entry/2016/01/17/180919)<br>
+[競馬予想 AI]https://github.com/aquakuma/keiba-AI
