@@ -15,11 +15,11 @@
 3. 馬券購入:予想モデルをもとに次のレースの予想を行い、レース直前(10分前)のオッズと照らし合わせて一定の期待値を超えていた場合に馬券を自動購入する。
 
 ## データ収集
-以下のサイトより、必要データを取得する。
-[netkeiba.com](https://db.netkeiba.com/?rf=navi)
+以下のサイトより、必要データを取得する。<br>
+[netkeiba.com](https://db.netkeiba.com/?rf=navi)<br>
 
-必要データ
-[必要データに関して]()を参照
+必要データ<br>
+[必要データに関して]()を参照<br>
 
 ## 競馬基礎知識
 [競馬基礎知識関係](https://github.com/fe2030/PredictaGallop/wiki/%E7%AB%B6%E9%A6%AC%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98%E9%96%A2%E4%BF%82)<br>
