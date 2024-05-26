@@ -4,7 +4,6 @@
 ## システム構成
 システム構成（後ほど修正）
 * Windows11
-* MySQL
 * python
 * LightGBM
 
