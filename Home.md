@@ -47,4 +47,5 @@ netkeiba各レースのURL構造<br>
 [AISS BLOG](https://aissblog.com/about_development_keiba_ai_1)<br>
 [競馬AI開発に役立つおすすめ書籍](https://aissblog.com/recommend_books)<br>
 [stockedge.jpの技術メモ](https://stockedge.hatenablog.com/entry/2016/01/17/180919)<br>
-[競馬予想 AI]https://github.com/aquakuma/keiba-AI
+[競馬予想 AI](https://github.com/aquakuma/keiba-AI)<br>
+[競馬予想で始めるデータ分析・機械学習](https://zenn.dev/dijzpeb/books/848d4d8e47001193f3fb/viewer/01_about)<br>
