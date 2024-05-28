@@ -17,22 +17,21 @@
 以下のサイトより、必要データを取得する。<br>
 [netkeiba.com](https://db.netkeiba.com/?rf=navi)<br>
 
-netkeiba各レースのURL構造
+netkeiba各レースのURL構造<br>
+
+![image](https://github.com/fe2030/PredictaGallop/assets/147333828/71f8f96e-39c8-41a0-be01-723513016ec4)<br>
+それぞれの数字は「西暦」「競馬場番号」「開催何回目か」「開催何日目か」「何レースか」を表している。<br>
+競馬場番号に関して<br>
+01	02	03	04	05	06	07	08	09	10<br>
+札幌	函館	福島	新潟	東京	中山	中京	京都	阪神	小倉<br>
+
+他のそれぞれの数字は以下のように考えれば大丈夫<br>
+開催は1回～6回<br>
+開催日は1日目～12日目<br>
+レースは1R~12R<br>
 
 必要データ<br>
 [必要データに関して]()（後ほど作成）を参照<br>
-![image](https://github.com/fe2030/PredictaGallop/assets/147333828/71f8f96e-39c8-41a0-be01-723513016ec4)
-それぞれの数字は「西暦」「競馬場番号」「開催何回目か」「開催何日目か」「何レースか」を表している。
-競馬場番号に関して
-01	02	03	04	05	06	07	08	09	10
-札幌	函館	福島	新潟	東京	中山	中京	京都	阪神	小倉
-***
-
-他のそれぞれの数字は以下のように考えれば大丈夫です。
-開催は1回～6回
-開催日は1日目～12日目
-レースは1R~12R
-
 ## 競馬基礎知識
 [競馬基礎知識関係](https://github.com/fe2030/PredictaGallop/wiki/%E7%AB%B6%E9%A6%AC%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98%E9%96%A2%E4%BF%82)<br>
 [競馬用語辞典](https://www.jra.go.jp/kouza/yougo/index.html)
