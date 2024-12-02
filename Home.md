@@ -39,6 +39,9 @@ netkeiba各レースのURL構造<br>
 [競馬基礎知識関係](https://github.com/fe2030/PredictaGallop/wiki/%E7%AB%B6%E9%A6%AC%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98%E9%96%A2%E4%BF%82)<br>
 [競馬用語辞典](https://www.jra.go.jp/kouza/yougo/index.html)
 
+## 競馬予測戦略
+[血統に関して]()<br>
+
 ## 参考サイト
 [「機械学習で競馬予想」をガチで作る〜「予測してみた」で終わらせないAI開発〜](https://qiita.com/dijzpeb/items/db74aa9726aaf55201eb)<br>
 [プログラミング初心者がChat gptを使って競馬AIを作った話](https://note.com/ladfk78952/n/n815386dd07f2)<br>
