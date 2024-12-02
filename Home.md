@@ -20,9 +20,9 @@
 [データ収集に関して](https://github.com/fe2030/PredictaGallop/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E5%8F%8E%E9%9B%86%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)<br>
 
 ## 競馬予測戦略
-### 予測方法と購入方法の戦略<br>
-[**着順予測戦略**](https://github.com/fe2030/PredictaGallop/wiki/%E7%9D%80%E9%A0%86%E4%BA%88%E6%B8%AC%E6%88%A6%E7%95%A5)<br>
-[**馬券戦略**](https://github.com/fe2030/PredictaGallop/wiki/%E9%A6%AC%E5%88%B8%E6%88%A6%E7%95%A5)
+予測方法と購入方法の戦略<br>
+[### **着順予測戦略**](https://github.com/fe2030/PredictaGallop/wiki/%E7%9D%80%E9%A0%86%E4%BA%88%E6%B8%AC%E6%88%A6%E7%95%A5)<br>
+[### **馬券戦略**](https://github.com/fe2030/PredictaGallop/wiki/%E9%A6%AC%E5%88%B8%E6%88%A6%E7%95%A5)
 
 戦略にあたっての知識<br>
 [馬の特性](https://github.com/fe2030/PredictaGallop/wiki/%E9%A6%AC%E3%81%AE%E7%89%B9%E6%80%A7)<br>
