@@ -17,15 +17,16 @@
 以下のサイトより、必要データを取得する。<br>
 [netkeiba.com](https://db.netkeiba.com/?rf=navi)<br>
 詳細は以下を参照
-[データ収集に関して](https://github.com/fe2030/PredictaGallop/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E5%8F%8E%E9%9B%86%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)
+[データ収集に関して](https://github.com/fe2030/PredictaGallop/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E5%8F%8E%E9%9B%86%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)<br>
 
+## 競馬予測戦略
+[馬の特性]()
+[血統に関して](https://github.com/fe2030/PredictaGallop/wiki/%E8%A1%80%E7%B5%B1%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)<br>
 
 ## 競馬基礎知識
 [競馬基礎知識関係](https://github.com/fe2030/PredictaGallop/wiki/%E7%AB%B6%E9%A6%AC%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98%E9%96%A2%E4%BF%82)<br>
 [競馬用語辞典](https://www.jra.go.jp/kouza/yougo/index.html)
 
-## 競馬予測戦略
-[血統に関して](https://github.com/fe2030/PredictaGallop/wiki/%E8%A1%80%E7%B5%B1%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)<br>
 
 ## 参考サイト
 [「機械学習で競馬予想」をガチで作る〜「予測してみた」で終わらせないAI開発〜](https://qiita.com/dijzpeb/items/db74aa9726aaf55201eb)<br>
