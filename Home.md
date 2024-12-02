@@ -40,7 +40,7 @@ netkeiba各レースのURL構造<br>
 [競馬用語辞典](https://www.jra.go.jp/kouza/yougo/index.html)
 
 ## 競馬予測戦略
-[血統に関して]()<br>
+[血統に関して](https://github.com/fe2030/PredictaGallop/wiki/%E8%A1%80%E7%B5%B1%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)<br>
 
 ## 参考サイト
 [「機械学習で競馬予想」をガチで作る〜「予測してみた」で終わらせないAI開発〜](https://qiita.com/dijzpeb/items/db74aa9726aaf55201eb)<br>
