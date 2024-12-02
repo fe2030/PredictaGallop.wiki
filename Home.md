@@ -16,7 +16,8 @@
 ## データ収集
 以下のサイトより、必要データを取得する。<br>
 [netkeiba.com](https://db.netkeiba.com/?rf=navi)<br>
-
+詳細は以下を参照
+[データ収集に関して](https://github.com/fe2030/PredictaGallop/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E5%8F%8E%E9%9B%86%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)
 
 
 ## 競馬基礎知識
