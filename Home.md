@@ -21,6 +21,7 @@
 
 ## 競馬予測戦略
 [馬の特性](https://github.com/fe2030/PredictaGallop/wiki/%E9%A6%AC%E3%81%AE%E7%89%B9%E6%80%A7)<br>
+[血統の主な馬](https://github.com/fe2030/PredictaGallop/wiki/%E8%A1%80%E7%B5%B1%E3%81%AE%E4%B8%BB%E3%81%AA%E9%A6%AC)
 [血統に関して](https://github.com/fe2030/PredictaGallop/wiki/%E8%A1%80%E7%B5%B1%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)<br>
 
 ## 競馬基礎知識
