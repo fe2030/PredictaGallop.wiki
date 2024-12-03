@@ -8,8 +8,8 @@ Harvilleの公式は、多選択競技における個々の選手（馬）が特
 
 例えば、馬が1着になる確率を \(P_i\)、2着になる確率を \(P_j\)、...と定義し、順位の確率を次のように計算します：
 
-- **馬\(i\)が1着、馬\(j\)が2着になる確率**：
-![image](https://github.com/user-attachments/assets/f64e0060-5b52-4c7a-a145-0d315a42f761)
+- **馬\(i\)が1着、馬\(j\)が2着になる確率**：<br>
+![image](https://github.com/user-attachments/assets/f64e0060-5b52-4c7a-a145-0d315a42f761)<br>
   ここで、
 * \(P_i\) は馬\(i\)が1着になる確率
 * \(1 - P_i\) は馬\(i\)が1着ではない確率
