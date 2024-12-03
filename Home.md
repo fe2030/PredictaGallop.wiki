@@ -19,6 +19,9 @@
 詳細は以下を参照<br>
 [データ収集に関して](https://github.com/fe2030/PredictaGallop/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E5%8F%8E%E9%9B%86%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)<br>
 JRA（日本中央競馬会）で含水量が発表されるようになったのは、2018年7月27日からです。この情報は、競馬場の馬場状態をより正確に把握するために重要な要素
+## 特徴量
+[特徴量について](https://github.com/fe2030/PredictaGallop/wiki/%E7%89%B9%E5%BE%B4%E9%87%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
 ## 競馬予測戦略
 予測方法と購入方法の戦略<br>
 [**着順予測戦略**](https://github.com/fe2030/PredictaGallop/wiki/%E7%9D%80%E9%A0%86%E4%BA%88%E6%B8%AC%E6%88%A6%E7%95%A5)<br>
