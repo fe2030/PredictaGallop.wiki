@@ -58,9 +58,3 @@ Harvilleの公式は、特定の順位を予測するための基本的なツー
 ### **入手先と論文情報**
 原論文：
 - Harville, D. A. (1973). "Assigning probabilities to the outcomes of multi-entry competitions." *Journal of the American Statistical Association*, 68(342), 312-316.
-
-入手方法：
-- 学術論文データベース（JSTORやSpringer）で閲覧可能。
-- 所属する大学や研究機関がJSTORにアクセス権を持っている場合、無料で閲覧可能なことがあります。
-
-URLが必要な場合は、再度検索を行います。
