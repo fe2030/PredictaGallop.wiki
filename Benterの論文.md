@@ -15,7 +15,7 @@ Benterの「A Simple Model for Forecasting Horse Races」では、競馬の予�
 
 #### 1. **ロジスティック回帰モデルの適用**
 - Benterは、ロジスティック回帰を用いて競馬の勝率をモデル化しました。<br>
-![Uploading image.png…]()
+![image](https://github.com/user-attachments/assets/4acad4aa-463b-4a57-b9dd-d13b84c3ac6e)
   - \(P_i\): 馬\(i\)が勝つ確率
   - \(x_i\): 馬\(i\)の特徴ベクトル（例：過去の成績、距離適性、騎手の成績）
   - \(\beta\): 特徴に対応する重みベクトル（学習によって調整）
