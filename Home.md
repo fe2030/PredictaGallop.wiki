@@ -31,8 +31,8 @@ JRA（日本中央競馬会）で含水量が発表されるようになった�
 [馬の特性](https://github.com/fe2030/PredictaGallop/wiki/%E9%A6%AC%E3%81%AE%E7%89%B9%E6%80%A7)<br>
 [血統の主な馬](https://github.com/fe2030/PredictaGallop/wiki/%E8%A1%80%E7%B5%B1%E3%81%AE%E4%B8%BB%E3%81%AA%E9%A6%AC)<br>
 [血統に関して](https://github.com/fe2030/PredictaGallop/wiki/%E8%A1%80%E7%B5%B1%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)<br>
-[Harvilleの公式](https://github.com/fe2030/PredictaGallop/wiki/Harville%E3%81%AE%E5%85%AC%E5%BC%8F)
-[Benterの論文](https://github.com/fe2030/PredictaGallop/wiki/Benter%E3%81%AE%E8%AB%96%E6%96%87)
+[Harvilleの公式](https://github.com/fe2030/PredictaGallop/wiki/Harville%E3%81%AE%E5%85%AC%E5%BC%8F)<br>
+[Benterの論文](https://github.com/fe2030/PredictaGallop/wiki/Benter%E3%81%AE%E8%AB%96%E6%96%87)<br>
 
 ## 競馬基礎知識
 [競馬基礎知識関係](https://github.com/fe2030/PredictaGallop/wiki/%E7%AB%B6%E9%A6%AC%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98%E9%96%A2%E4%BF%82)<br>
